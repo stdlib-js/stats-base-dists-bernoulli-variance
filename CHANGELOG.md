@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-11)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`1671644`](https://github.com/stdlib-js/stdlib/commit/1671644aa00da331fff771a6b19909347583a8ee) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/variance` [(#17322)](https://github.com/stdlib-js/stdlib/pull/17322) _(by Razeen Shaheed)_
 -   [`16d985e`](https://github.com/stdlib-js/stdlib/commit/16d985e8f1381b27d29cb7d7179c4eba64233392) - **test:** migrate `stats/base/dists/bernoulli/variance` to ULP-based assertions [(#15428)](https://github.com/stdlib-js/stdlib/pull/15428) _(by Divyanshu)_
 -   [`f38e8a7`](https://github.com/stdlib-js/stdlib/commit/f38e8a7b433e0e9888eb57c83f4374073089ad85) - **docs:** clean-up parameters in Julia fixtures scripts _(by Philipp Burckhardt)_
 
@@ -25,10 +26,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Divyanshu
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
